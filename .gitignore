@@ -1,0 +1,46 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# DeepEval local cache and test artifacts
+.deepeval/
+.deepeval_cache/
+.deepeval_cache.json
+deepeval-cache.json
+.last_test_run.json
+.test_run/
+
+# Generated evaluation reports
+reports/
+
+# Local logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
